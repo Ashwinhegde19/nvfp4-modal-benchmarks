@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modal-nvfp4-benchmarks"
+version = "0.1.0"
+description = "Benchmarking NVIDIA NVFP4 quantized models on Modal serverless GPUs"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["."]

@@ -1,0 +1,11 @@
+model: "nvidia/Qwen3.6-27B-NVFP4"
+max_model_len: 32768
+max_tokens: 256
+gpu: "A100:80gb"
+prompts:
+  - "Explain quantum computing in two sentences."
+  - "Write a Python function to check if a string is a palindrome."
+  - "What are the trade-offs of quantizing LLMs to 4-bit?"
+  - "Summarize the transformer architecture briefly."
+  - "Write a SQL query to find the top 5 customers by revenue."
+  - "Describe the difference between serverless GPUs and on-prem GPUs in one paragraph."
